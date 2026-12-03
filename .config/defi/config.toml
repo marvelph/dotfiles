@@ -1,0 +1,45 @@
+disabled_keys = ["mod-cmd-1", "mod-cmd-2", "mod-cmd-3", "mod-cmd-4", "mod-cmd-5", "mod-cmd-6", "mod-cmd-7", "mod-cmd-8", "mod-cmd-9", "mod-cmd-down", "mod-cmd-end", "mod-cmd-h", "mod-cmd-home", "mod-cmd-i", "mod-cmd-j", "mod-cmd-k", "mod-cmd-l", "mod-cmd-left", "mod-cmd-right", "mod-cmd-u", "mod-cmd-up", "mod-equal", "mod-h", "mod-i", "mod-j", "mod-k", "mod-l", "mod-quote", "mod-r", "mod-shift-cmd-down", "mod-shift-cmd-h", "mod-shift-cmd-j", "mod-shift-cmd-k", "mod-shift-cmd-l", "mod-shift-cmd-left", "mod-shift-cmd-right", "mod-shift-cmd-up", "mod-shift-comma", "mod-shift-h", "mod-shift-i", "mod-shift-j", "mod-shift-k", "mod-shift-l", "mod-shift-period", "mod-shift-slash", "mod-shift-u", "mod-u"]
+[layout]
+default_column_width = 0.5000000000000001
+
+[input]
+scroll_gestures = true
+scroll_gesture_fingers = 3
+overview_gesture = true
+overview_gesture_fingers = 4
+scroll_gesture_modifier = "none"
+mouse_follows_focus = true
+
+[keys]
+alt-ctrl-shift-home = "move-column first"
+alt-ctrl-shift-end = "move-column last"
+alt-ctrl-shift-pagedown = "move-column-to-workspace down"
+alt-ctrl-shift-pageup = "move-column-to-workspace up"
+"alt-ctrl-:" = "join-window right"
+alt-ctrl-shift-1 = "move-column-to-workspace-position 1"
+alt-ctrl-shift-2 = "move-column-to-workspace-position 2"
+alt-ctrl-shift-3 = "move-column-to-workspace-position 3"
+alt-ctrl-shift-4 = "move-column-to-workspace-position 4"
+alt-ctrl-shift-5 = "move-column-to-workspace-position 5"
+alt-ctrl-shift-6 = "move-column-to-workspace-position 6"
+alt-ctrl-shift-7 = "move-column-to-workspace-position 7"
+alt-ctrl-shift-8 = "move-column-to-workspace-position 8"
+alt-ctrl-shift-9 = "move-column-to-workspace-position 9"
+"alt-ctrl-^" = "cycle-width next"
+alt-ctrl-period = "focus-floating next"
+alt-ctrl-comma = "focus-floating previous"
+alt-ctrl-slash = "toggle-cheatsheet"
+alt-cmd-ctrl-pagedown = "reorder-workspace down"
+alt-cmd-ctrl-pageup = "reorder-workspace up"
+alt-ctrl-down = "focus-window-or-workspace down"
+alt-ctrl-up = "focus-window-or-workspace up"
+alt-ctrl-shift-left = "move-column left"
+alt-ctrl-shift-right = "move-column right"
+alt-ctrl-shift-down = "move-window-or-to-workspace down"
+alt-ctrl-shift-up = "move-window-or-to-workspace up"
+
+[menu_bar]
+columns = true
+
+[workspaces]
+show_name_on_switch = true
