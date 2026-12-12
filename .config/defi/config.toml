@@ -8,7 +8,6 @@ scroll_gesture_fingers = 3
 overview_gesture = true
 overview_gesture_fingers = 4
 scroll_gesture_modifier = "none"
-mouse_follows_focus = true
 
 [keys]
 alt-ctrl-shift-home = "move-column first"
