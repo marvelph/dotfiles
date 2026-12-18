@@ -4,6 +4,5 @@
     "terminal.integrated.fontFamily": "Hack Nerd Font Mono",
     "terminal.integrated.macOptionIsMeta": true,
     "dart.flutterSdkPath": "/opt/homebrew/share/flutter",
-    "workbench.editor.swipeToNavigate": true,
     "editor.fontFamily": "SF Mono"
 }
